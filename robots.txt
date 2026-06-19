@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://branth246.github.io/cn-igamesports-com/sitemap.xml

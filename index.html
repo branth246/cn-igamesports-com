@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爱游戏体育 · 稳定入口与清晰说明</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fcfcfc;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e2a3a;
+            line-height: 1.6;
+            padding: 2rem 1.2rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .page {
+            max-width: 720px;
+            width: 100%;
+        }
+
+        /* ----- hero ----- */
+        .hero {
+            margin-top: 2rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #141c24;
+            margin-bottom: 1rem;
+        }
+
+        .hero .sub {
+            font-size: 1.1rem;
+            color: #4b5a6b;
+            max-width: 600px;
+            margin-bottom: 1.8rem;
+            font-weight: 350;
+        }
+
+        .hero .tagline {
+            display: inline-block;
+            background: #eef2f5;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            color: #2a3f50;
+            letter-spacing: 0.01em;
+        }
+
+        /* ----- section 通用 ----- */
+        section {
+            margin-bottom: 3.2rem;
+        }
+
+        h2 {
+            font-size: 1.45rem;
+            font-weight: 500;
+            color: #1a2633;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.25rem;
+            border-bottom: 1px solid #e2e8ee;
+        }
+
+        p, li {
+            font-size: 1rem;
+            color: #26323f;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .italic-note {
+            background: #f5f7fa;
+            padding: 1.2rem 1.8rem;
+            border-radius: 14px;
+            font-size: 0.95rem;
+            color: #2c3e50;
+            border-left: 4px solid #b3c2d2;
+            margin: 1.8rem 0;
+        }
+
+        /* ----- 特点卡片 (优势区) ----- */
+        .feature-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+            margin-top: 0.6rem;
+        }
+
+        .feature-card {
+            flex: 1 1 200px;
+            background: #ffffff;
+            border: 1px solid #e7edf3;
+            border-radius: 18px;
+            padding: 1.5rem 1.2rem;
+            transition: box-shadow 0.15s;
+        }
+
+        .feature-card:hover {
+            box-shadow: 0 6px 16px rgba(0,0,0,0.03);
+        }
+
+        .feature-card .icon {
+            font-size: 1.8rem;
+            margin-bottom: 0.6rem;
+            display: block;
+            line-height: 1;
+        }
+
+        .feature-card h3 {
+            font-size: 1.05rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #19222d;
+        }
+
+        .feature-card p {
+            font-size: 0.9rem;
+            color: #465867;
+            margin-bottom: 0;
+        }
+
+        /* ----- FAQ 摘要 ----- */
+        .faq-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .faq-item .q {
+            font-weight: 500;
+            color: #0f1a26;
+            margin-bottom: 0.2rem;
+            font-size: 1rem;
+        }
+
+        .faq-item .a {
+            color: #3b4c5d;
+            padding-left: 0.2rem;
+            font-size: 0.95rem;
+        }
+
+        .faq-more {
+            font-size: 0.9rem;
+            color: #5d6e7e;
+            margin-top: 0.8rem;
+        }
+
+        /* ----- 链接 & 底部 ----- */
+        .inline-link {
+            color: #1c4e7c;
+            text-decoration: none;
+            border-bottom: 1px dotted #b2c9db;
+            font-weight: 430;
+        }
+
+        .inline-link:hover {
+            border-bottom-color: #1c4e7c;
+        }
+
+        .bottom-links {
+            border-top: 1px solid #e0e6ed;
+            padding-top: 1.8rem;
+            margin-top: 1.2rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem 2.5rem;
+            font-size: 0.9rem;
+        }
+
+        .bottom-links a {
+            color: #2f4c6b;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+        }
+
+        .bottom-links a:hover {
+            border-bottom-color: #2f4c6b;
+        }
+
+        .colophon {
+            margin-top: 2.5rem;
+            font-size: 0.8rem;
+            color: #7f8f9f;
+            text-align: center;
+            border-top: 1px dashed #d9e0e8;
+            padding-top: 1.8rem;
+        }
+
+        /* ----- 响应式 ----- */
+        @media (max-width: 480px) {
+            body {
+                padding: 1.2rem 1rem;
+            }
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+            .hero .sub {
+                font-size: 1rem;
+            }
+            .feature-card {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+
+        <!-- hero -->
+        <div class="hero">
+            <span class="tagline">自然 · 稳定 · 可感</span>
+            <h1>了解爱游戏体育<br>从一处稳妥的页面开始</h1>
+            <p class="sub">
+                没有冗余的跳转，只有清晰的引导。我们希望每一位使用者都能在安静的界面里，快速理解平台的定位与用途。
+            </p>
+        </div>
+
+        <!-- 优势区：稳定入口 & 简洁体验 -->
+        <section>
+            <h2>为什么可以把它当作一个稳定的出发点</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <span class="icon">🧭</span>
+                    <h3>入口清晰</h3>
+                    <p>域名直接对应品牌，不必在多层跳转中寻找。主页结构一目了然，减少不必要的认知负担。</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">📄</span>
+                    <h3>内容直白</h3>
+                    <p>页面以说明和引导为主，不堆叠夸张的标语。每段文字都围绕「如何使用与理解」展开。</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">⚙️</span>
+                    <h3>轻量访问</h3>
+                    <p>界面克制，加载迅速，无论使用何种设备都能获得一致的基础体验。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 说明区：从页面说明切入 -->
+        <section>
+            <h2>关于这个站点 · 一些说明</h2>
+            <p>
+                <a href="https://cn-igamesports.com" class="inline-link">爱游戏体育</a> 
+                是一个以体育信息与互动内容为主的平台。本介绍页存在的目的，是帮助首次接触的用户了解其基本轮廓，并提供一个不被打扰的阅读环境。
+            </p>
+            <p>
+                站内不刻意隐藏功能，也不诱导点击。每一个链接和入口都有明确的上下文，你可以根据自己的节奏浏览。
+            </p>
+            <div class="italic-note">
+                💡 我们相信，好的引导是沉默的。你不需要记住复杂的路径，只需要知道从哪里开始。
+            </div>
+            <p>
+                如果你希望直接访问主站，随时可以使用上方的链接，或者通过搜索引擎找到 
+                <a href="https://cn-igamesports.com" class="inline-link">爱游戏体育</a> 
+                —— 无论哪种方式，你看到的都将是一致的、稳定的界面。
+            </p>
+        </section>
+
+        <!-- FAQ 摘要（非完整列表，只取最常被问到的 2-3 条） -->
+        <section>
+            <h2>常见疑问 · 摘要</h2>
+            <div class="faq-item">
+                <div class="q">▸ 这个页面和主站是什么关系？</div>
+                <div class="a">这是独立介绍页，帮助你预先了解平台调性。主站功能完全不受影响，你可以通过页面中的链接直接前往。</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">▸ 移动端访问体验如何？</div>
+                <div class="a">本页面以及主站均适配手机与平板，内容重新排布，字号与间距均经过调整，阅读舒适。</div>
+            </div>
+            <div class="faq-item">
+                <div class="q">▸ 是否有必要注册或下载额外程序？</div>
+                <div class="a">不需要。所有基础浏览与信息获取都可以在浏览器中完成。保持简单，是我们的原则。</div>
+            </div>
+            <p class="faq-more">—— 更多细节可以前往主站浏览，或通过站点内页的指引获得答案。</p>
+        </section>
+
+        <!-- 底部链接 -->
+        <div class="bottom-links">
+            <a href="https://cn-igamesports.com" class="inline-link">爱游戏体育</a>
+            <a href="#">页面说明</a>
+            <a href="#">内容指引</a>
+            <a href="#">常见问题</a>
+        </div>
+
+        <div class="colophon">
+            © 爱游戏体育 · 本介绍页仅用于信息展示与引导
+        </div>
+    </div>
+</body>
+</html>
